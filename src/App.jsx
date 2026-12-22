@@ -172,11 +172,37 @@ function App() {
     github: true
   },
   {
+    title: "DuckDB",
+    role: "Open Source Contribution · Docs",
+    period: "2026",
+    description: "Merged pull request to the official DuckDB documentation: a guide for reading and writing data on RustFS, an S3-compatible object store, plus a RustFS entry on the S3 API page.",
+    tech: ["DuckDB", "SQL", "Python", "S3 API", "RustFS", "Docker"],
+    achievements: [
+      "Every command and query in the guide was run on DuckDB 2.0.1 and 1.4.5",
+      "Tested Parquet and CSV reads, Hive-partitioned writes and a 147 MB multipart upload read back in full"
+    ],
+    link: "https://github.com/duckdb/duckdb-web/pull/7973",
+    github: true
+  },
+  {
+    title: "AgentBus",
+    role: "Open Source Contribution · Frontend",
+    period: "2026",
+    description: "Two merged pull requests to the web cockpit of AgentBus, open-source middleware for running coding agents. Exporting a long session now shows live progress and can be cancelled cleanly.",
+    tech: ["React", "TypeScript", "AbortController"],
+    achievements: [
+      "Cancelling, or leaving the conversation, stops the export with no partial file and no error message",
+      "Progress stays correct when an export restarts after a conflict, covered by new tests"
+    ],
+    link: "https://github.com/StaysUp/agentbus-cockpit/pull/2",
+    github: true
+  },
+  {
     title: "BrandsGateway E-commerce Platform",
     role: "Full-Stack Developer",
-    period: "April 2023 - Present",
+    period: "April 2023 - December 2026",
     description: "Enterprise B2B e-commerce platform managing 15+ international vendor integrations across Europe. Automated product synchronization processing 10,000+ products daily.",
-    tech: ["PHP", "Laravel", "WordPress", "WooCommerce", "Node-RED", "MySQL", "AWS", "GPT-4"],
+    tech: ["PHP", "Laravel", "WordPress", "WooCommerce", "Node-RED", "MySQL", "S3 API", "GPT-4o"],
     achievements: [
       "95% reduction in manual data entry",
       "99.5% system uptime",
@@ -225,18 +251,18 @@ function App() {
   const skills = {
   "Languages": ["TypeScript", "Go", "Python", "JavaScript", "PHP", "Java", "C#", "SQL"],
   "Backend": ["Node.js", "Express", "Laravel", "Spring Boot", "ASP.NET Core", "Redis Streams", "Queues & workers", "REST", "Socket.io", "Node-RED"],
-  "AI & LLM": ["Agentic pipelines", "GPT-4 / OpenAI", "Gemini", "Groq", "Vercel AI SDK", "Structured output", "RAG", "Evaluation", "Claude Code", "Cursor"],
+  "AI & LLM": ["LLM pipelines", "GPT-4o / OpenAI", "Gemini", "Groq", "Vercel AI SDK", "Structured output", "RAG", "Evaluation", "Claude Code", "Cursor"],
   "Data": ["PostgreSQL", "MySQL / MariaDB", "SQLite", "SQL Server", "Supabase (RLS, Realtime)", "Prisma", "Neon"],
   "Frontend & Mobile": ["React", "Next.js", "React Native", "Expo", "Vue.js", "Tailwind CSS", "Zustand", "TanStack Query"],
-  "Cloud & Quality": ["AWS (S3, Lambda)", "Docker", "GitHub Actions", "Linux", "Prometheus", "Grafana", "Graylog", "Sentry", "Vitest / Jest", "Vercel"],
+  "Cloud & Quality": ["S3 API (Scaleway)", "Docker", "GitHub Actions", "Linux", "Prometheus", "Grafana", "Graylog", "Sentry", "Vitest / Jest", "Vercel"],
   "Security": ["SPF / DKIM / DMARC", "MIME parsing", "SSRF hardening", "Row-level security", "JWT rotation", "Fuzz testing"],
   "E-commerce": ["WooCommerce", "WordPress", "Shopify", "OpenCart", "Mirakl"],
   };
 
   const strengths = [
-    { title: "Production backend", text: "Node.js, TypeScript, Go, PHP/Laravel, Java Spring Boot. Queues, workers, REST APIs and 15+ third-party integrations (OAuth, API keys, tokens)." },
+    { title: "Production backend", text: "Node.js, TypeScript, .NET/C#, Go, PHP/Laravel, Java Spring Boot. Queues, workers, REST APIs and 15+ third-party integrations (OAuth, API keys, tokens)." },
     { title: "Reliability by design", text: "Watchdogs, dead-letter queues, idempotent writes, backpressure, versioned rollback. 99.5% uptime; Graylog cut debugging time by 60%." },
-    { title: "Applied AI & LLMs", text: "GPT-4, Gemini, Groq. Structured output, closed vocabularies, cost caps, fallbacks, and dev/holdout evaluation instead of guesswork." },
+    { title: "Applied AI & LLMs", text: "GPT-4o, Gemini, Groq. Structured output, closed vocabularies, cost caps, fallbacks, and dev/holdout evaluation instead of guesswork." },
     { title: "Security mindset", text: "SPF/DKIM/DMARC, hostile-input parsing, SSRF hardening, row-level security, token rotation, data minimisation, fuzz testing." },
     { title: "Full product ownership", text: "Next.js, React, React Native/Expo, PostgreSQL, Supabase. From schema and API to UI, CI/CD, analytics and monitoring." },
     { title: "Healthcare domain", text: "Remote patient monitoring (vitals, medications, doctor-patient chat) and medication reminders, with RLS so each doctor sees only their patients." }
@@ -302,7 +328,7 @@ function App() {
             </h1>
             <h2 className="hero-subtitle">Backend & AI Engineer · Production Pipelines · Full-Stack & Mobile</h2>
             <p className="hero-description">
-              I build systems that hold up in production — an agentic GPT-4 pipeline processing 10,000+ products a day at 99.5% uptime,
+              I build systems that hold up in production — marketplace integrations at Rinkit, an LLM-powered pipeline (GPT-4o) that processed 10,000+ products a day at 99.5% uptime,
               an open-source email threat-analysis service in Go, and AI products on web and mobile. Open to remote, hybrid or relocation.
             </p>
             <div className="hero-cta">
@@ -333,14 +359,14 @@ function App() {
   stack: {
     backend: ["Node.js", "Go", "Laravel"],
     queues: ["Redis Streams", "workers"],
-    ai: ["GPT-4", "Gemini", "Groq"],
+    ai: ["GPT-4o", "Gemini", "Groq"],
     data: ["PostgreSQL", "MariaDB"],
     product: ["Next.js", "React Native"],
   },
 
   currentWork: () => (
-    "Owning a production AI pipeline"
-    + " — 10,000+ products/day, 99.5% up"
+    "Marketplace integrations at Rinkit"
+    + " — .NET, PostgreSQL, React"
   )
 }`}</code></pre>
               </div>
@@ -356,18 +382,18 @@ function App() {
           <div className="about-content">
             <div className="about-text">
               <p className="lead">
-                Backend engineer who builds systems that hold up in production. For <strong>3.5 years</strong> I have been the <strong>sole backend engineer at BrandsGateway</strong>, a B2B luxury fashion marketplace.
+                Backend engineer with <strong>4 years of experience</strong> building systems that hold up in production. I'm a <strong>Software Engineer (Integrations) at Rinkit</strong>, where I build marketplace integrations for the company's in-house ERP, starting with Shopify.
               </p>
               <p>
-                There I designed and own an <strong>agentic GPT-4 pipeline</strong> that processes <strong>10,000+ untrusted vendor records a day</strong> across <strong>15+ integrations</strong>, with stuck-job recovery, per-item state isolation, versioned rollback and full observability.
+                Before that I was the <strong>sole backend engineer at BrandsGateway</strong>, a B2B luxury fashion marketplace. There I designed and ran an <strong>LLM-powered pipeline (GPT-4o)</strong> that processed <strong>10,000+ untrusted vendor records a day</strong> across <strong>15+ integrations</strong>, with stuck-job recovery, per-item state isolation, versioned rollback and full observability.
               </p>
               <p>
                 In 2026 I shipped, on my own, an open-source <strong>email threat-analysis service in Go and Python</strong>, an AI lead-discovery SaaS, an AI stylist, a social habit app and <strong>two healthcare apps</strong>. I treat cost, security and reliability as features, and work AI-native with Claude Code and Cursor while owning every line.
               </p>
               <div className="about-stats">
                 <div className="stat">
-                  <div className="stat-number">3.5 yrs</div>
-                  <div className="stat-label">Sole backend engineer</div>
+                  <div className="stat-number">4 yrs</div>
+                  <div className="stat-label">Backend engineering experience</div>
                 </div>
                 <div className="stat">
                   <div className="stat-number">10K+</div>
@@ -411,17 +437,42 @@ function App() {
               <div className="timeline-marker"></div>
               <div className="timeline-content">
                 <div className="timeline-header">
+                  <h3>Software Engineer – Integrations</h3>
+                  <span className="timeline-period">December 2026 - Present</span>
+                </div>
+                <h4 className="timeline-company">Rinkit • Hybrid, Skopje</h4>
+                <p className="timeline-summary">Marketplace integrations for the company's in-house ERP, starting with Shopify.</p>
+                <ul className="timeline-achievements">
+                  <li><strong>Built for real-world conditions.</strong> Idempotent webhooks, reconciliation and rate-limit handling.</li>
+                  <li><strong>Shipped with proof.</strong> Integration tests on real PostgreSQL (Testcontainers), PR review and CI on every change.</li>
+                </ul>
+                <div className="tech-tags">
+                  <span>.NET / C#</span>
+                  <span>PostgreSQL</span>
+                  <span>Hangfire</span>
+                  <span>React</span>
+                  <span>Shopify API</span>
+                  <span>Webhooks</span>
+                  <span>Testcontainers</span>
+                </div>
+              </div>
+            </div>
+
+            <div className="timeline-item">
+              <div className="timeline-marker"></div>
+              <div className="timeline-content">
+                <div className="timeline-header">
                   <h3>Senior Software Engineer</h3>
-                  <span className="timeline-period">April 2023 - Present</span>
+                  <span className="timeline-period">April 2023 - December 2026</span>
                 </div>
                 <h4 className="timeline-company">BrandsGateway • Remote</h4>
                 <p className="timeline-summary">Sole backend engineer for a B2B luxury fashion e-commerce marketplace serving retailers across Europe.</p>
                 <ul className="timeline-achievements">
-                  <li><strong>AI content pipeline.</strong> Designed and run an agentic GPT-4 pipeline in Node-RED that writes titles and descriptions for 10,000+ SKUs, with prompt versioning, category-aware classification and automated quality control.</li>
-                  <li><strong>Reliability by design.</strong> Built a self-healing watchdog that recovers stuck jobs, per-product keyed state isolation and lock/completion tracking, keeping the platform at 99.5% uptime.</li>
+                  <li><strong>AI content pipeline.</strong> Designed and ran an LLM-powered pipeline (GPT-4o) in Node-RED that wrote titles and descriptions for 10,000+ SKUs, with prompt versioning, category-aware classification and automated quality control.</li>
+                  <li><strong>Reliability by design.</strong> Built a self-healing watchdog that recovers stuck jobs, per-product keyed state isolation and lock/completion tracking, which kept the platform at 99.5% uptime.</li>
                   <li><strong>Vendor platform.</strong> Architected the B2B platform behind 15+ international vendor integrations, including 8+ vendor APIs with OAuth, API-key and token auth, plus WooCommerce REST integrations for real-time inventory and orders.</li>
-                  <li><strong>Automation at scale.</strong> Replaced manual imports with automated sync for 10,000+ products a day, cutting manual data entry by 95%; every feed passes schema-enforced validation with self-healing fallbacks.</li>
-                  <li><strong>Safe rollback & observability.</strong> S3-backed version history with SQLite tracking (~2,000 records/s) reverts a bad import in minutes; Graylog across the platform cut debugging time by 60%, with Slack alerts for failures.</li>
+                  <li><strong>Automation at scale.</strong> Replaced manual imports with automated sync for 10,000+ products a day, cutting manual data entry by 95%; every feed passed schema-enforced validation with self-healing fallbacks.</li>
+                  <li><strong>Safe rollback & observability.</strong> S3-backed version history with SQLite tracking (~2,000 records/s) reverted a bad import in minutes; Graylog across the platform cut debugging time by 60%, with Slack alerts for failures.</li>
                 </ul>
                 <div className="tech-tags">
                   <span>Node.js</span>
@@ -431,9 +482,9 @@ function App() {
                   <span>MySQL</span>
                   <span>PostgreSQL</span>
                   <span>SQLite</span>
-                  <span>AWS S3</span>
+                  <span>S3 API</span>
                   <span>Graylog</span>
-                  <span>GPT-4</span>
+                  <span>GPT-4o</span>
                   <span>WooCommerce</span>
                 </div>
               </div>
