@@ -328,7 +328,7 @@ function App() {
             </h1>
             <h2 className="hero-subtitle">Backend & AI Engineer · Production Pipelines · Full-Stack & Mobile</h2>
             <p className="hero-description">
-              I build systems that hold up in production — marketplace integrations at Rinkit, an LLM-powered pipeline (GPT-4o) that processed 10,000+ products a day at 99.5% uptime,
+              I build systems that hold up in production — a Shopify integration live in three weeks at Rinkit, an LLM-powered pipeline (GPT-4o) that processed 10,000+ products a day at 99.5% uptime,
               an open-source email threat-analysis service in Go, and AI products on web and mobile. Open to remote, hybrid or relocation.
             </p>
             <div className="hero-cta">
@@ -382,7 +382,7 @@ function App() {
           <div className="about-content">
             <div className="about-text">
               <p className="lead">
-                Backend engineer with <strong>4 years of experience</strong> building systems that hold up in production. I'm a <strong>Software Engineer (Integrations) at Rinkit</strong>, where I build marketplace integrations for the company's in-house ERP, starting with Shopify.
+                Backend engineer with <strong>4 years of experience</strong> building systems that hold up in production. I'm a <strong>Software Engineer (Integrations) at Rinkit</strong>, where I shipped the <strong>Shopify integration</strong> of an in-house ERP to production in my <strong>first three weeks</strong>. Next is Mirakl.
               </p>
               <p>
                 Before that I was the <strong>sole backend engineer at BrandsGateway</strong>, a B2B luxury fashion marketplace. There I designed and ran an <strong>LLM-powered pipeline (GPT-4o)</strong> that processed <strong>10,000+ untrusted vendor records a day</strong> across <strong>15+ integrations</strong>, with stuck-job recovery, per-item state isolation, versioned rollback and full observability.
@@ -441,19 +441,23 @@ function App() {
                   <span className="timeline-period">December 2026 - Present</span>
                 </div>
                 <h4 className="timeline-company">Rinkit • Hybrid, Skopje</h4>
-                <p className="timeline-summary">Marketplace integrations for the company's in-house ERP, starting with Shopify.</p>
+                <p className="timeline-summary">Sales-channel integrations for an in-house order and warehouse ERP (.NET, PostgreSQL, React) selling on Shopify, Amazon and Mirakl.</p>
                 <ul className="timeline-achievements">
-                  <li><strong>Built for real-world conditions.</strong> Idempotent webhooks, reconciliation and rate-limit handling.</li>
-                  <li><strong>Shipped with proof.</strong> Integration tests on real PostgreSQL (Testcontainers), PR review and CI on every change.</li>
+                  <li><strong>Shopify, live in three weeks.</strong> Shipped it to the production release in my first three weeks: OAuth store onboarding, order and SKU sync over the GraphQL Admin API, webhook updates with scheduled reconciliation.</li>
+                  <li><strong>Built for real-world load.</strong> Shipment and tracking confirmation, refunds with duplicate-send protection, and a distributed rate limiter on Valkey (Redis-compatible) that coordinates API calls across servers.</li>
+                  <li><strong>Next: Mirakl.</strong> Extending the platform to Mirakl marketplaces; every change backed by integration tests on real PostgreSQL.</li>
                 </ul>
                 <div className="tech-tags">
                   <span>.NET / C#</span>
+                  <span>EF Core</span>
                   <span>PostgreSQL</span>
                   <span>Hangfire</span>
+                  <span>GraphQL</span>
+                  <span>OAuth 2.0</span>
+                  <span>Valkey</span>
                   <span>React</span>
-                  <span>Shopify API</span>
-                  <span>Webhooks</span>
                   <span>Testcontainers</span>
+                  <span>xUnit</span>
                 </div>
               </div>
             </div>
