@@ -380,16 +380,27 @@ function App() {
         <div className="container">
           <h2 className="section-title">About Me</h2>
           <div className="about-content">
+            <div className="about-intro">
+              <div className="about-text">
+                <p className="lead">
+                  Backend engineer with <strong>4 years of experience</strong> building systems that hold up in production. I'm a <strong>Software Engineer (Integrations) at Rinkit</strong>, where I shipped the <strong>Shopify integration</strong> of an in-house ERP to production in my <strong>first three weeks</strong>. Next is Mirakl.
+                </p>
+                <p>
+                  Before that I was the <strong>sole backend engineer at BrandsGateway</strong>, a B2B luxury fashion marketplace. There I designed and ran an <strong>LLM-powered pipeline (GPT-4o)</strong> that processed <strong>10,000+ untrusted vendor records a day</strong> across <strong>15+ integrations</strong>, with stuck-job recovery, per-item state isolation, versioned rollback and full observability.
+                </p>
+                <p>
+                  In 2026 I shipped, on my own, an open-source <strong>email threat-analysis service in Go and Python</strong>, an AI lead-discovery SaaS, an AI stylist, a social habit app and <strong>two healthcare apps</strong>. I treat cost, security and reliability as features, and work AI-native with Claude Code and Cursor while owning every line.
+                </p>
+              </div>
+              <img
+                src="/profile.jpg"
+                alt="Gligorco Gligorov"
+                className="about-photo"
+                width="800"
+                height="800"
+              />
+            </div>
             <div className="about-text">
-              <p className="lead">
-                Backend engineer with <strong>4 years of experience</strong> building systems that hold up in production. I'm a <strong>Software Engineer (Integrations) at Rinkit</strong>, where I shipped the <strong>Shopify integration</strong> of an in-house ERP to production in my <strong>first three weeks</strong>. Next is Mirakl.
-              </p>
-              <p>
-                Before that I was the <strong>sole backend engineer at BrandsGateway</strong>, a B2B luxury fashion marketplace. There I designed and ran an <strong>LLM-powered pipeline (GPT-4o)</strong> that processed <strong>10,000+ untrusted vendor records a day</strong> across <strong>15+ integrations</strong>, with stuck-job recovery, per-item state isolation, versioned rollback and full observability.
-              </p>
-              <p>
-                In 2026 I shipped, on my own, an open-source <strong>email threat-analysis service in Go and Python</strong>, an AI lead-discovery SaaS, an AI stylist, a social habit app and <strong>two healthcare apps</strong>. I treat cost, security and reliability as features, and work AI-native with Claude Code and Cursor while owning every line.
-              </p>
               <div className="about-stats">
                 <div className="stat">
                   <div className="stat-number">4 yrs</div>
