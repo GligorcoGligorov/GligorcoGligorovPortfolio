@@ -383,7 +383,7 @@ function App() {
             <div className="about-intro">
               <div className="about-text">
                 <p className="lead">
-                  Backend engineer with <strong>4 years of experience</strong> building systems that hold up in production. I'm a <strong>Software Engineer (Integrations) at Rinkit</strong>, where I shipped the <strong>Shopify integration</strong> of an in-house ERP to production in my <strong>first three weeks</strong>. Next is Mirakl.
+                  Backend engineer with <strong>4 years of experience</strong> building systems that hold up in production. I'm a <strong>Software Engineer (Integrations) at Rinkit</strong>, where I shipped the <strong>Shopify integration</strong> of an in-house ERP to production in my <strong>first three weeks</strong>. I'm now extending the platform to Mirakl marketplaces.
                 </p>
                 <p>
                   Before that I was the <strong>sole backend engineer at BrandsGateway</strong>, a B2B luxury fashion marketplace. There I designed and ran an <strong>LLM-powered pipeline (GPT-4o)</strong> that processed <strong>10,000+ untrusted vendor records a day</strong> across <strong>15+ integrations</strong>, with stuck-job recovery, per-item state isolation, versioned rollback and full observability.
@@ -456,7 +456,7 @@ function App() {
                 <ul className="timeline-achievements">
                   <li><strong>Shopify, live in three weeks.</strong> Shipped it to the production release in my first three weeks: OAuth store onboarding, order and SKU sync over the GraphQL Admin API, webhook updates with scheduled reconciliation.</li>
                   <li><strong>Built for real-world load.</strong> Shipment and tracking confirmation, refunds with duplicate-send protection, and a distributed rate limiter on Valkey (Redis-compatible) that coordinates API calls across servers.</li>
-                  <li><strong>Next: Mirakl.</strong> Extending the platform to Mirakl marketplaces; every change backed by integration tests on real PostgreSQL.</li>
+                  <li><strong>Now: Mirakl.</strong> Extending the platform to Mirakl marketplaces; every change backed by integration tests on real PostgreSQL.</li>
                 </ul>
                 <div className="tech-tags">
                   <span>.NET / C#</span>
