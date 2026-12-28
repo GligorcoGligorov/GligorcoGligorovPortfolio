@@ -326,7 +326,7 @@ function App() {
               <span className="title-line">Hi, I'm</span>
               <span className="title-name">Gligorco Gligorov</span>
             </h1>
-            <h2 className="hero-subtitle">Backend & AI Engineer · Production Pipelines · Full-Stack & Mobile</h2>
+            <h2 className="hero-subtitle">Full-Stack & AI Product Engineer · Integrations · Production AI</h2>
             <p className="hero-description">
               I build systems that hold up in production — a Shopify integration live in three weeks at Rinkit, an LLM-powered pipeline (GPT-4o) that processed 10,000+ products a day at 99.5% uptime,
               an open-source email threat-analysis service in Go, and AI products on web and mobile. Open to remote, hybrid or relocation.
@@ -353,7 +353,7 @@ function App() {
               <div className="window-content">
                 <pre><code>{`const developer = {
   name: "Gligorco Gligorov",
-  role: "Backend & AI Engineer",
+  role: "Full-Stack & AI Product Engineer",
   location: "Skopje · remote / hybrid",
 
   stack: {
